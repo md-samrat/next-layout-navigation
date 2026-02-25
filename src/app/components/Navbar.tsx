@@ -8,10 +8,11 @@ function Navbar() {
     {name:"Home",path:'/'},
     {name:"About",path:'/about'},
     {name:"Contact",path:'/contact'},
-    {name:"Blog",path:'/blog'}
+    {name:"Blog",path:'/blog'},
+    {name:"Posts",path:'/posts'}
   ]
   const pathname = usePathname();
-  console.log(pathname)
+  // console.log(pathname)
   return (
     <nav className='flex items-center justify-between border-b p-6 w-11/12 mx-auto' >
       <div>Logo</div>
