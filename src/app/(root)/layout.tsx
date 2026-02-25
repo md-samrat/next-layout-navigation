@@ -13,7 +13,10 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Next App",
+  title: {
+    default:'Bike Share',
+    template:"%s | Bike Share"
+  },
   description: "Layout & Navigation",
 };
 
