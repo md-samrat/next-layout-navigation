@@ -34,7 +34,7 @@ export default function RootLayout({
       <header >
         <Navbar/>
       </header>
-        <main className="p-6 w-11/12 mx-auto">
+        <main className="p-6 w-11/12 mx-auto h-screen">
           {children}
         </main>
         <footer className="p-6 w-11/12 mx-auto border-t">

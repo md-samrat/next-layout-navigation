@@ -1,5 +1,7 @@
+"use client"
 import Link from 'next/link'
-import React from 'react'
+import { usePathname } from 'next/navigation'
+
 
 function Navbar() {
   const navItems = [
@@ -8,12 +10,19 @@ function Navbar() {
     {name:"Contact",path:'/contact'},
     {name:"Blog",path:'/blog'}
   ]
+  const pathname = usePathname();
+  console.log(pathname)
   return (
     <nav className='flex items-center justify-between border-b p-6 w-11/12 mx-auto' >
       <div>Logo</div>
       <ul className='flex items-center gap-4'>
         {
-          navItems.map((item,idx)=><li key={idx}><Link href={item.path}>{item.name}</Link></li>)
+          navItems.map((item,idx)=>{
+            const isActive = pathname === item.path
+            return (
+              <li key={idx}><Link className={`${isActive ? "text-white font-bold":"text-gray-600 font-thin"}`} href={item.path}>{item.name}</Link></li>
+            )
+          })
         }
       </ul>
     </nav>
